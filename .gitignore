@@ -1,0 +1,6 @@
+trader/
+__pycache__/
+*.pyc
+.env
+config.json
+.DS_Store
